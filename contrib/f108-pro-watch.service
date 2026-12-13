@@ -1,5 +1,6 @@
 [Unit]
 Description=Aula F108 Pro: sync LCD clock on connect, color the F-row per layout
+PartOf=graphical-session.target
 
 [Service]
 ExecStart=%h/.local/bin/f108-pro watch
@@ -7,4 +8,4 @@ Restart=on-failure
 RestartSec=10
 
 [Install]
-WantedBy=default.target
+WantedBy=graphical-session.target

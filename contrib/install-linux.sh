@@ -31,7 +31,7 @@ go build -o "$HOME/.local/bin/f108-pro" .
 echo "4/4 systemd user service f108-pro-watch"
 install -Dm644 contrib/f108-pro-watch.service "$HOME/.config/systemd/user/f108-pro-watch.service"
 systemctl --user daemon-reload
-systemctl --user enable f108-pro-watch
+systemctl --user reenable f108-pro-watch
 systemctl --user restart f108-pro-watch
 
 echo "Done. fnmode=$(cat /sys/module/hid_apple/parameters/fnmode 2>/dev/null || echo 'not loaded')"

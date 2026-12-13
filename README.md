@@ -115,7 +115,9 @@ Switching connection modes (FN + ~ / 1-4) resets the LCD to the settings menu.
 On Windows the official software immediately sends a clock sync, which also
 restores the selected screen; on Linux nothing does. `f108-pro watch` does the
 same: it syncs the clock whenever the keyboard connects or switches between USB
-and 2.4G (Bluetooth is not supported). Run it as a systemd user service:
+and 2.4G (Bluetooth is not supported). Run it as a systemd user service. It
+follows the graphical session, so it reconnects to the new session D-Bus after
+logging out and back in:
 
 ```bash
 mkdir -p ~/.config/systemd/user
